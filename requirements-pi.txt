@@ -1,0 +1,6 @@
+# system packages first:
+#   sudo apt install python3-venv python3-opencv python3-numpy python3-flask i2c-tools python3-gpiozero python3-lgpio
+# then, in a venv created with --system-site-packages:
+ncnn
+RPLCD
+smbus2

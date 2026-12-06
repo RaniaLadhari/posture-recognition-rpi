@@ -1,0 +1,10 @@
+# dataset and generated caches (not published)
+dataset/
+feat_*.npz
+*.log
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+posture-env/
