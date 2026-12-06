@@ -12,8 +12,6 @@ on a 16×2 I2C LCD and with an LED.
   <img src="docs/demo_three_people.jpg" width="49%" alt="Live demo with three people">
 </p>
 
-> Mini-project — Higher Institute of Computer Science, 3rd year Embedded Systems (2026–2027).
-> Team: Rania Ladhari, Firas Louhichi, Zaid Hajji, Oussema Tebai — Supervisor: Ms. Sarra Ben Hlima.
 
 ## How it works
 
